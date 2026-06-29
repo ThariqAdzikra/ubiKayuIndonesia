@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap');
+@import "tailwindcss";
+
+/* ===== Design System: Custom Theme ===== */
+@theme {
+  --color-com-bg: #FAF8F5;
+  --color-com-primary: #3D251E;
+  --color-com-secondary: #7A5C43;
+  --color-com-accent: #2E7D32;
+  --color-com-accent-hover: #1B5E20;
+  --color-com-surface: #FFFFFF;
+
+  --font-heading: 'Merriweather', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+/* ===== Base Styles ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-com-bg);
+  color: var(--color-com-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===== Scrollbar Styling ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-com-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-com-secondary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-com-primary);
+}
+
+/* ===== Selection Styling ===== */
+::selection {
+  background: var(--color-com-accent);
+  color: white;
+}
